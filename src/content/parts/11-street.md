@@ -10,7 +10,7 @@ In New York between 1988 and 1999, flyers were handed out on street corners, out
 
 ### Who works on a street team?
 
-In New York in the early 2000s, guerrilla marketing street teams drew on "underemployed art students and former graffiti writers," paid "by unit distributed." Agencies and advertisers kept a "see-no-evil, hear-no-evil" arrangement with them.[^prt-places-street] That arrangement matters for the law below: in England and Wales, the offense is pinned on the business the poster promotes, not only on whoever held the paste brush.
+In New York in the early 2000s, guerrilla marketing street teams drew on "underemployed art students and former graffiti writers," paid "by unit distributed." Agencies and advertisers kept a "see-no-evil, hear-no-evil" arrangement with them.[^prt-places-street] That deniability counts for less in England and Wales, where the law pins the offense on the business the poster promotes, not only on whoever held the paste brush.
 
 ### Where did billposting rules come from?
 
@@ -22,7 +22,7 @@ In 19th-century London, brands hired "wild billstickers"; from the 1860s the tra
 
 England and Wales have no formal definition of fly-posting. The government's 2000 good practice guide describes it as displaying advertising material on buildings and street furniture "without the consent of the owner." The offense sits in section 224 of the Town and Country Planning Act 1990, displaying an advert in breach of the Advertisement Regulations, with a maximum fine at the time of £1,000, plus £100 for each day a continuing offense went on after conviction. Under section 224(4), the person whose goods or business the poster promotes is deemed to be displaying it. Section 225 lets councils remove unattributed posters without notice, or after at least two days' notice if the poster names someone, and section 132 of the Highways Act 1980 lets highway authorities remove marks on the highway, fly-posting on street furniture included, without notice.[^prt-detr-flyposting]
 
-The same guide records Birmingham prosecuting 250 cases against record companies and fly-posting firms, with only one in nine succeeding, and names Camden among councils with successful prosecutions.[^prt-detr-flyposting]
+The guide also records Birmingham prosecuting 250 cases against record companies and fly-posting firms, with only one in nine succeeding, and names Camden among councils with successful prosecutions.[^prt-detr-flyposting]
 
 The Clean Neighbourhoods and Environment Act 2005 tightened things. Councils could set their own fixed penalty for graffiti and fly-posting, with the default rising from £50 to £75; removal notices were extended to fly-posting; the section 224 defense was narrowed to having no knowledge or taking all reasonable steps; and when the person who put a poster up could not be identified, councils could recover removal costs from the business it promoted if that business ignored a removal notice.[^prt-cnea-notes]
 
@@ -32,7 +32,7 @@ In June 2004, the London borough of Camden took out Anti-Social Behaviour Orders
 
 To find the executive responsible, Camden hired private detectives who approached Sony posing as fly-posting contractors; the evidence included vehicle-hire invoices with the executive's signature, and photos and CCTV of the vans. The order stopped Sony UK fly-posting in England and Wales, and Sony settled out of court and offered to pay Camden's costs. Earlier planning prosecutions had typically brought fines of only £300.[^prt-building-camden]
 
-Camden's head of litigation, Richard Gruet, called it "pretty outrageous that multinational companies are cynically engaged in criminal activity to promote their wares." Westminster issued an ultimatum to 12 companies caught fly-posting.[^prt-dw-flyposting] A further ASBO was granted against the managing director of an ambient media and marketing agency, barring him from organizing fly-posting in Camden for two years, and councillor John Thane said fly-posting in the borough fell 95 percent once the council began using ASBOs; that figure is the council's own.[^prt-artspro-asbo]
+Camden's head of litigation, Richard Gruet, called it "pretty outrageous that multinational companies are cynically engaged in criminal activity to promote their wares." Westminster issued an ultimatum to 12 companies caught fly-posting.[^prt-dw-flyposting] A further ASBO was granted against the managing director of an ambient media and marketing agency, barring him from organizing fly-posting in Camden for two years, and councillor John Thane said fly-posting in the borough fell 95 percent once the council began using ASBOs, by the council's own count.[^prt-artspro-asbo]
 
 ### Is it legal to hand out flyers in the US?
 
@@ -50,11 +50,11 @@ The Court said visual clutter "constitutes a significant substantive evil within
 
 Seattle Ordinance 117066, passed in 1994, banned handbills, signs and posters on traffic control devices, utility poles, lamp posts, city-owned structures and city-owned trees. Between December 1998 and October 1999 the city removed 149 signs put up by the moving company Mighty Movers and invoiced it; the company agreed it owed $7,870 unless the ordinance was held unconstitutional.[^prt-findlaw-seattle]
 
-The Washington Court of Appeals struck the ban down in 2002, holding that utility poles along streets and sidewalks were a traditional public forum and the ordinance overbroad.[^prt-findlaw-seattle] The Stranger reported that the court found the ban was not "narrowly tailored" and that the city's 11 poster kiosks were not an adequate substitute; the ban had passed under city attorney Mark Sidran and was modeled on a 1980s Los Angeles ban.[^prt-stranger-seattle] It was reinstated by the Washington Supreme Court on September 9, 2004, which reversed the appeals court: "We uphold the ordinance as a content neutral regulation governing a nonpublic forum." Justice Madsen wrote the opinion, joined by four other justices; two concurrences and a dissent were filed.[^prt-findlaw-seattle]
+The Washington Court of Appeals struck the ban down in 2002, holding that utility poles along streets and sidewalks were a traditional public forum and the ordinance overbroad.[^prt-findlaw-seattle] The ban was not "narrowly tailored," the court found, and the city's 11 poster kiosks were no adequate substitute; The Stranger noted it had passed under city attorney Mark Sidran, modeled on a 1980s Los Angeles ban.[^prt-stranger-seattle] On September 9, 2004, the Washington Supreme Court reversed the appeals court and brought the ban back: "We uphold the ordinance as a content neutral regulation governing a nonpublic forum." Justice Madsen wrote the opinion, joined by four other justices; two concurrences and a dissent were filed.[^prt-findlaw-seattle]
 
-### Can you put flyers on poles or car windshields in New York?
+### What do New York's rules say about poles and windshields?
 
-No to both. New York City Administrative Code section 10-119 bans pasting, posting, nailing or attaching material to curbs, trees, lampposts, utility poles, hydrants, mailboxes, traffic signs and more. It creates a **rebuttable presumption** that whoever's name, phone number or other identifying information appears on the material posted it or had it posted, and the Sanitation commissioner can subpoena phone records to find them.[^prt-nyc-admincode]
+New York City Administrative Code section 10-119 bans pasting, posting, nailing or attaching material to curbs, trees, lampposts, utility poles, hydrants, mailboxes, traffic signs and more. It creates a **rebuttable presumption** that whoever's name, phone number or other identifying information appears on the material posted it or had it posted, and the Sanitation commissioner can subpoena phone records to find them.[^prt-nyc-admincode]
 
 The Department of Sanitation says plainly: "It's illegal to put flyers and business cards on car or truck windows," or to post them on city property such as lampposts and traffic signs, with fines of $75 to $500.[^prt-dsny] The city's penalty schedule lists illegal posting of a handbill or notice at $75 for a first offense and $150 for a second (default $200), and stickers or decals on public or private property at $150 (default $500).[^prt-nyc-ecb]
 
@@ -66,16 +66,16 @@ San Francisco allows posting on some poles, with conditions. Under Public Works 
 
 The old French wall sign "Défense d'afficher - loi du 29 juillet 1881" means "no posting" and cites the press-freedom law of 1881, which has mayors set aside official notice boards. Outdoor advertising is now governed by the Code de l'environnement: no posting on trees or on listed historic monuments, and the building owner's written consent is required. Penalties include an administrative fine of €1,500 from the préfet, a criminal fine of €7,500 applied once for each illegal advert, €15 to €150 a day for late removal, and €68 for damaging official notices.[^prt-cdj-paris]
 
-### How the rules compare
+### How do flyer laws compare from place to place?
 
 | Place | Handing out | Posting on poles and street furniture | Who is held responsible | Penalties as published |
 |---|---|---|---|---|
-| England and Wales | Not covered here | Offense without consent (TCPA 1990 s.224; Highways Act 1980 s.132)[^prt-detr-flyposting] | The business the poster promotes is deemed to display it[^prt-detr-flyposting] | £1,000 plus £100 a day (2000); fixed penalty default £75 (2005)[^prt-cnea-notes] |
+| England and Wales | - | Offense without consent (TCPA 1990 s.224; Highways Act 1980 s.132)[^prt-detr-flyposting] | The business the poster promotes is deemed to display it[^prt-detr-flyposting] | £1,000 plus £100 a day (2000); fixed penalty default £75 (2005)[^prt-cnea-notes] |
 | US (federal) | Protected (Lovell 1938, Schneider 1939)[^prt-lii-handbills] | Cities may ban it (Taxpayers for Vincent 1984)[^prt-lii-vincent] | Set by each city | Set by each city |
-| Seattle | Not covered here | Banned on poles; ban upheld 2004[^prt-findlaw-seattle] | Not covered here | $7,870 invoiced for 149 signs (1998 to 1999)[^prt-findlaw-seattle] |
+| Seattle | - | Banned on poles; ban upheld 2004[^prt-findlaw-seattle] | - | $7,870 invoiced for 149 signs (1998 to 1999)[^prt-findlaw-seattle] |
 | New York City | Banned on car and truck windows[^prt-dsny] | Banned (Admin. Code 10-119)[^prt-nyc-admincode] | Name or phone number on the bill[^prt-nyc-admincode] | $75 first, $150 second[^prt-nyc-ecb] |
-| San Francisco | Not covered here | Allowed on some poles, 8.5 x 11 max, dated, down within 10 days[^prt-sf-pw] | The poster | $100 to $500[^prt-sf-pw] |
-| France | Not covered here | Owner's written consent; none on trees or listed monuments[^prt-cdj-paris] | Not covered here | €7,500 per illegal advert (criminal)[^prt-cdj-paris] |
+| San Francisco | - | Allowed on some poles, 8.5 x 11 max, dated, down within 10 days[^prt-sf-pw] | The poster | $100 to $500[^prt-sf-pw] |
+| France | - | Owner's written consent; none on trees or listed monuments[^prt-cdj-paris] | - | €7,500 per illegal advert (criminal)[^prt-cdj-paris] |
 
 ### What has to be on a flyer?
 
@@ -93,7 +93,7 @@ Billing is negotiated alongside fee, stage and set time. Live Nation booker Brya
 
 Disagreements go public. The Ringer lists Joyner Lucas objecting to being listed 10th on the Lollapalooza 2022 poster (he later walked the complaint back), 2 Chainz objecting to eighth place on Governors Ball 2018, and Burna Boy complaining that his name was too small on Coachella 2019.[^prt-ringer-size] Some events step around the fight: festivals promoted by Insomniac bill alphabetically, and Glastonbury's 2022 poster used equal type sizes below its four headliners.[^prt-ringer-size] The Great Escape, with about 500 acts, keeps most of its artwork in alphabetical order.[^prt-vice-billing]
 
-The poster can also be argued with after it is printed. Journalist Luke Bailey edited the lineup poster for Wireless, a three-day July festival in London's Finsbury Park, to show only the women on the bill: three acts out of about 40. Lily Allen shared it with the line "The struggle is real."[^prt-huffpost-wireless] The [lineup poster's move online](/feed/) and [letterpress-era bills](/letterpress/) have chapters of their own. For how the festivals themselves run, see https://wristband.cold.fyi/.
+The poster can also be argued with after it is printed. Journalist Luke Bailey edited the lineup poster for Wireless, a three-day July festival in London's Finsbury Park, to show only the women on the bill: three acts out of about 40. Lily Allen shared it with the line "The struggle is real."[^prt-huffpost-wireless] The lineup poster's [move online](/feed/) and its [letterpress ancestors](/letterpress/) have chapters of their own. For how the festivals themselves run, see https://wristband.cold.fyi/.
 
 [^prt-nosleep]: Cuepoint / Medium - "No Sleep: NYC Nightlife Flyers 1988 to 1999" (excerpt, Adrian Bartos and Evan Auerbach, powerHouse Books) - https://medium.com/cuepoint/no-sleep-nyc-nightlife-flyers-1988-to-1999-5442e4a7d52c
 [^prt-places-street]: Places Journal (Samuel Holleran) - "The Stealthy Politics of Urban Advertising" - 2021-07-27 - https://placesjournal.org/article/the-stealthy-politics-of-urban-advertising/

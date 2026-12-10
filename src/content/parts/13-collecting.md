@@ -14,7 +14,7 @@ Japan has its own books rather than databases: "Manga Corps: An archive of Japan
 
 ### Where are the early hip-hop flyers?
 
-At Cornell. The **Cornell Hip Hop Party and Event Flyers** collection holds more than 1,000 flyers from about 1976 to 1984, nearly 500 of them digitized.[^wld-cornell-hiphop] The library names Buddy Esquire, "The Flyer King," and Phase 2 among the designers.[^wld-cornell-hiphop] The flyers came from the collector Johan Kugelberg, who donated his in 2007, and the digitized set includes 127 that once belonged to Breakbeat Lenny.[^wld-cornell-hiphop] The digitized flyers are free to view; the collection page states no reuse license.[^wld-cornell-hiphop] The story of those flyers is in [the hip-hop chapter](/hiphop/).
+At Cornell. The **Cornell Hip Hop Party and Event Flyers** collection holds more than 1,000 flyers from about 1976 to 1984, nearly 500 of them digitized.[^wld-cornell-hiphop] The library names Buddy Esquire, "The Flyer King," and Phase 2 among the designers.[^wld-cornell-hiphop] The flyers came from the collector Johan Kugelberg, who donated his in 2007, and the digitized set includes 127 that once belonged to Breakbeat Lenny.[^wld-cornell-hiphop] The digitized flyers are free to view, with no reuse license stated.[^wld-cornell-hiphop] The story of those flyers is in [the hip-hop chapter](/hiphop/).
 
 ### Where are the psychedelic posters held?
 
@@ -40,7 +40,7 @@ Other material sits with private collectors. The roughly 4,000 Jamaican dancehal
 
 ### How are concert posters graded?
 
-**CGC**, the grading company, grades posters for condition on a 10-point scale.[^wld-cgc-skeleton] Three results reported by CGC, all from Heritage Auctions:
+**CGC**, the grading company, grades posters for condition on a 10-point scale.[^wld-cgc-skeleton] Three CGC-graded posters that went for six figures at Heritage Auctions:
 
 | Poster | Artist (as CGC credits it) | Grade | Price | Date | Buyer's premium |
 |---|---|---|---|---|---|

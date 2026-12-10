@@ -1,0 +1,100 @@
+[
+ {
+  "name": "Letterpress and wood type",
+  "era": "19th century (text-heavy woodblock posters were commonplace)",
+  "look": "Stacked lines of type in mixed faces and sizes on a rigid grid",
+  "why": "Raised type and blocks from the case; the standard for text before color printing",
+  "source_url": "https://www.vam.ac.uk/articles/a-short-history-of-the-poster"
+ },
+ {
+  "name": "Split fountain / rainbow roll",
+  "era": "",
+  "look": "Bands of color blending into a gradient across one press pass",
+  "why": "Several colors from one run of a letterpress",
+  "source_url": "https://hatchshowprint.com/blog/more-rainbow-rolls-than-summer-showers"
+ },
+ {
+  "name": "Stone lithography",
+  "era": "Invented 1798; color posters from 1866",
+  "look": "Hand-drawn image and lettering, layered color from separate stones",
+  "why": "A crayon drawing on the stone prints directly",
+  "source_url": "https://www.vam.ac.uk/articles/a-short-history-of-the-poster"
+ },
+ {
+  "name": "Offset lithography",
+  "era": "Commercial from around the turn of the 20th century; most posters still today",
+  "look": "Flat, even reproduction of any artwork",
+  "why": "Light plates and automation made long runs affordable and efficient",
+  "source_url": "https://www.cooperhewitt.org/2015/05/12/vincente-canet-cabellon-offset-lithography/"
+ },
+ {
+  "name": "Ganged printing (gang-up)",
+  "era": "",
+  "look": "Several images or pages printed together on one sheet",
+  "why": "Pieces sharing a sheet share one make ready",
+  "source_url": "https://www.uc.edu/about/printing-services/resources/glossary.html"
+ },
+ {
+  "name": "Screenprinting",
+  "era": "",
+  "look": "Thick ink with a velvety presence, one color per screen",
+  "why": "No expensive press; hands-on, one screen per color",
+  "source_url": "https://www.cooperhewitt.org/2015/05/13/andy-warhol-screenprinting/"
+ },
+ {
+  "name": "Mimeograph",
+  "era": "Edison patent 1876; Edison Mimeograph from 1887",
+  "look": "Stencil-printed copies that got weaker with each duplication",
+  "why": "Cheap short runs for schools, places of worship, small businesses and community groups",
+  "source_url": "https://spectrum.ieee.org/getting-inked-up-thank-thomas-edison"
+ },
+ {
+  "name": "Spirit duplicator (ditto)",
+  "era": "",
+  "look": "Purple copies that degraded over a run",
+  "why": "Dye-wax master; cheap short-run school and office copying",
+  "source_url": "https://spectrum.ieee.org/getting-inked-up-thank-thomas-edison"
+ },
+ {
+  "name": "Photocopier (xerography)",
+  "era": "Xerox 914 from 1959; New York club flyers of the 1988 to 1999 era",
+  "look": "Dry, black-and-white copies",
+  "why": "Kinko's copies on card stock, trimmed on a paper cutter",
+  "source_url": "https://medium.com/cuepoint/no-sleep-nyc-nightlife-flyers-1988-to-1999-5442e4a7d52c"
+ },
+ {
+  "name": "Print Gocco",
+  "era": "1977-2008",
+  "look": "Small home screenprints",
+  "why": "Home screenprinting kit that used flash bulbs to expose its stencil",
+  "source_url": "https://www.itsnicethat.com/articles/the-view-from-tokyo-risograph-in-japan-print-graphic-design-261124"
+ },
+ {
+  "name": "Risograph",
+  "era": "Riso's RISOGRAPH line from 1980; design revival by 2016",
+  "look": "Grainy, imperfect, handmade-feeling spot color; overlapping runs mix new colors",
+  "why": "Low cost, soy-based ink; master made and printed in one machine",
+  "source_url": "https://eyeondesign.aiga.org/design-with-limitations-how-graphic-designers-are-harnessing-the-rise-of-risograph/"
+ },
+ {
+  "name": "Fluorescent pigment (Day-Glo)",
+  "era": "Glow paint 1934; printable pigment after the Second World War",
+  "look": "Glowing color",
+  "why": "A postwar fluorescent pigment that printed like conventional pigment",
+  "source_url": "https://chemistry.berkeley.edu/node/1318"
+ },
+ {
+  "name": "Die-cut",
+  "era": "",
+  "look": "Poster trimmed to a shape",
+  "why": "Shape cut out after printing; Cooper Hewitt holds die-cut screenprint and offset examples",
+  "source_url": "https://collection.cooperhewitt.org/exhibitions/68744915/page3"
+ },
+ {
+  "name": "Pigment inkjet (digital)",
+  "era": "Example: Darren Cullen, 2018",
+  "look": "Direct print from a digital file",
+  "why": "Printed straight from a digital file",
+  "source_url": "https://www.vam.ac.uk/articles/a-short-history-of-the-poster"
+ }
+]

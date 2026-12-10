@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Letterpress",
+  "definition": "Printing from raised type, rules and blocks that are inked and pressed into the paper; it dates to the 15th century.",
+  "section": "print",
+  "source_url": "https://www.cooperhewitt.org/2015/05/10/hendricus-theodorus-wijdeveld-letterpress-printing/"
+ },
+ {
+  "term": "Chase",
+  "definition": "The metal frame that type and blocks are locked into on a letterpress.",
+  "section": "print",
+  "source_url": "https://www.cooperhewitt.org/2015/05/10/hendricus-theodorus-wijdeveld-letterpress-printing/"
+ },
+ {
+  "term": "Split fountain",
+  "definition": "Dividing a press's ink fountain with wedges so several colors print side by side in one pass, blending a little where they meet.",
+  "section": "print",
+  "source_url": "https://hatchshowprint.com/blog/more-rainbow-rolls-than-summer-showers"
+ },
+ {
+  "term": "Rainbow roll",
+  "definition": "Several inks laid on the rollers with no separators so they blend into one continuous gradient.",
+  "section": "print",
+  "source_url": "https://hatchshowprint.com/blog/more-rainbow-rolls-than-summer-showers"
+ },
+ {
+  "term": "Lithography",
+  "definition": "Printing from a flat stone or plate on which greasy drawn areas take oil-based ink and wet areas refuse it; invented by Alois Senefelder in 1798.",
+  "section": "print",
+  "source_url": "https://www.vam.ac.uk/articles/a-short-history-of-the-poster"
+ },
+ {
+  "term": "Offset lithography",
+  "definition": "Ink moves from a flexible plate to a rubber blanket and then to paper; the standard way to print posters in long runs.",
+  "section": "print",
+  "source_url": "https://www.cooperhewitt.org/2015/05/12/vincente-canet-cabellon-offset-lithography/"
+ },
+ {
+  "term": "Screenprint (serigraph)",
+  "definition": "Ink pushed by a rubber blade through a stenciled mesh, one screen per color, leaving a thick layer of ink with a velvety presence.",
+  "section": "print",
+  "source_url": "https://www.cooperhewitt.org/2015/05/13/andy-warhol-screenprinting/"
+ },
+ {
+  "term": "Mimeograph",
+  "definition": "A stencil duplicator that forces ink through a stencil onto paper; sold as the Edison Mimeograph from 1887 and used for short runs by schools, places of worship and community groups.",
+  "section": "print",
+  "source_url": "https://spectrum.ieee.org/getting-inked-up-thank-thomas-edison"
+ },
+ {
+  "term": "Spirit duplicator (ditto)",
+  "definition": "The school copier that printed purple copies from a dye-wax master; the smelly ink people remember was usually the ditto's, not the mimeograph's.",
+  "section": "print",
+  "source_url": "https://www.smithsonianmag.com/history/duplication-nation-3D-printing-rise-180954332/"
+ },
+ {
+  "term": "Risograph",
+  "definition": "A Japanese stencil printer that burns the image into a master, wraps it around an ink drum and prints one color per run.",
+  "section": "print",
+  "source_url": "https://www.atlasobscura.com/articles/risograph-machines"
+ },
+ {
+  "term": "Gang-up",
+  "definition": "An imposition that places two or more images or pages together on a single sheet.",
+  "section": "print",
+  "source_url": "https://www.uc.edu/about/printing-services/resources/glossary.html"
+ },
+ {
+  "term": "Make ready",
+  "definition": "All the activities required to prepare a press for printing.",
+  "section": "print",
+  "source_url": "https://kb.wisc.edu/doitprint/glossary.php?q=*"
+ },
+ {
+  "term": "Dry transfer (rub-down type)",
+  "definition": "Letters printed on a carrier sheet and rubbed down one at a time onto artwork; Letraset launched its first dry-transfer faces in 1961.",
+  "section": "print",
+  "source_url": "https://eyemagazine.com/feature/article/rub-down-revolution"
+ },
+ {
+  "term": "Fly-posting",
+  "definition": "Displaying advertising on buildings and street furniture without the owner's consent; an offense in England and Wales.",
+  "section": "street",
+  "source_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/7788/156909.pdf"
+ },
+ {
+  "term": "Rebuttable presumption",
+  "definition": "New York City presumes that whoever's name, phone number or other identifying information is on a posted bill posted it or had it posted, unless they prove otherwise.",
+  "section": "street",
+  "source_url": "https://law.justia.com/codes/new-york/2006/new-york-city-administrative-code-new/adc010-119_10-119.html"
+ },
+ {
+  "term": "Billing",
+  "definition": "The order and type size of the acts on a bill or lineup poster; the headliner takes the top slot in the largest type.",
+  "section": "street",
+  "source_url": "https://artists.spotify.com/en/blog/glossary-of-music-terms-live-performances"
+ },
+ {
+  "term": "100% billing",
+  "definition": "A contract term giving an act its name at full headliner type size in all advertising.",
+  "section": "street",
+  "source_url": "https://www.hypebot.com/hypebot/2018/04/live-performance-agreements-a-brief-look.html"
+ },
+ {
+  "term": "Approval clause",
+  "definition": "A contract right for the artist or agent to approve artwork and flyers before they go out; bookers say only a handful of artists have one.",
+  "section": "street",
+  "source_url": "https://www.vice.com/en/article/festival-lineup-order-names-font-size-booking"
+ }
+]

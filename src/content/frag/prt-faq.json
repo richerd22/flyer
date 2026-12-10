@@ -1,0 +1,37 @@
+[
+ {
+  "q": "What is risograph printing and why do designers use it?",
+  "a": "A risograph is a Japanese stencil printer that burns the image into a master, wraps it around an ink drum and prints one color per run, best on uncoated paper and suited to runs of about 50 to 10,000 copies. Designers like its grainy, imperfect look, its low cost and how easy it is to hack.",
+  "section": "print"
+ },
+ {
+  "q": "What is a split fountain print?",
+  "a": "Split fountain is a letterpress technique where wedges divide the ink fountain so several colors sit in separate bands on the rollers. An oscillating roller blends the colors a little where they meet, giving a gradient in one pass.",
+  "section": "print"
+ },
+ {
+  "q": "How were punk flyers made before computers?",
+  "a": "Mostly with photocopiers, rub-down lettering and glue. Letraset's dry-transfer type, launched in 1961, was used by punk designers for handbills, sleeves and posters, and the photocopier turned photos and collage into high-contrast black and white.",
+  "section": "print"
+ },
+ {
+  "q": "Is fly-posting illegal in the UK?",
+  "a": "In England and Wales, displaying an advert without consent is an offense under section 224 of the Town and Country Planning Act 1990, and the business the poster promotes is deemed to display it. The Clean Neighbourhoods and Environment Act 2005 let councils set their own fixed penalties, with the default rising from £50 to £75. This is general information, not legal advice.",
+  "section": "street"
+ },
+ {
+  "q": "Is it illegal to put flyers on telephone poles?",
+  "a": "It depends on the city. In 1984 the US Supreme Court upheld Los Angeles's ban on signs on utility poles, while San Francisco allows dated signs no larger than 8.5 x 11 inches on some poles. Check the current local code; this is not legal advice.",
+  "section": "street"
+ },
+ {
+  "q": "Can you put flyers on car windshields in New York?",
+  "a": "No. New York City's Department of Sanitation says it is illegal to put flyers and business cards on car or truck windows, with fines of $75 to $500.",
+  "section": "street"
+ },
+ {
+  "q": "How do festivals decide font size on lineup posters?",
+  "a": "Billing is negotiated alongside fee, stage and set time; agents weigh ticket sales, streams, social numbers and Google Trends, and see watermarked mockups before release. Some events avoid the fight by billing alphabetically, and Glastonbury used equal type sizes below its four headliners in 2022.",
+  "section": "street"
+ }
+]

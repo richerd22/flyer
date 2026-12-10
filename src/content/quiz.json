@@ -1,0 +1,122 @@
+[
+ {
+  "q": "A 1959 Buddy Holly poster for the Moorhead Armory spent about 50 years where after falling off a telephone pole?",
+  "options": [
+   "In a library archive",
+   "In a maintenance worker's closet",
+   "Under a stage",
+   "In a record shop window"
+  ],
+  "answer": 1,
+  "why": "It sat in a maintenance worker's closet; the date and venue on it are written in red grease pencil. As of its sale in November 2022 it held the concert poster auction record.",
+  "section": "letterpress"
+ },
+ {
+  "q": "When does the Country Music Hall of Fame date the opening of Hatch Show Print in Nashville?",
+  "options": [
+   "1879",
+   "1912",
+   "1934",
+   "1952"
+  ],
+  "answer": 0,
+  "why": "April 12, 1879, when Charles and Herbert Hatch opened their shop.",
+  "section": "letterpress"
+ },
+ {
+  "q": "Globe Poster's posters were designed to be read from what?",
+  "options": [
+   "Across a dance floor",
+   "A car doing 40 mph",
+   "The back of a stadium",
+   "A subway platform"
+  ],
+  "answer": 1,
+  "why": "The Smithsonian says Globe's posters were made to be read from a car doing 40 mph, in letterpress wood type, silkscreen and Day-Glo inks.",
+  "section": "letterpress"
+ },
+ {
+  "q": "The SFO Museum calls which poster 'widely considered the first true rock poster of the 1960s'?",
+  "options": [
+   "Skeleton and Roses",
+   "The Seed, for the Red Dog Saloon",
+   "The first Fillmore BG poster",
+   "A Joint Show poster"
+  ],
+  "answer": 1,
+  "why": "The Seed advertised The Charlatans at the Red Dog Saloon in Virginia City.",
+  "section": "psychedelic"
+ },
+ {
+  "q": "Which of these was NOT one of the five San Francisco poster artists the SFO Museum names?",
+  "options": [
+   "Wes Wilson",
+   "Victor Moscoso",
+   "Rick Griffin",
+   "Raymond Pettibon"
+  ],
+  "answer": 3,
+  "why": "The five are Wes Wilson, Alton Kelley, Stanley Mouse, Victor Moscoso and Rick Griffin. Pettibon came later, with Black Flag and SST.",
+  "section": "psychedelic"
+ },
+ {
+  "q": "Cornell University Library says punk flyers were made especially with what?",
+  "options": [
+   "Letterpress",
+   "Photocopiers",
+   "Screenprinting",
+   "Offset lithography"
+  ],
+  "answer": 1,
+  "why": "Cheap technology, especially photocopiers: collage, crude handwriting, amateur drawing and very little color.",
+  "section": "punk"
+ },
+ {
+  "q": "Buddy Esquire, the Bronx party flyer artist, borrowed his style from what?",
+  "options": [
+   "Comic books",
+   "Art Deco movie posters",
+   "Swiss modernism",
+   "Psychedelic posters"
+  ],
+  "answer": 1,
+  "why": "Sotheby's describes his style as borrowing heavily from Art Deco movie poster designs. He made an estimated 300 flyers between 1978 and 1984.",
+  "section": "hiphop"
+ },
+ {
+  "q": "What does Christie's say about the famous index card invitation to Kool Herc's August 1973 party?",
+  "options": [
+   "It is the most valuable hip-hop item ever sold",
+   "No contemporary examples are known to survive; the familiar one is an artistic recreation",
+   "It was printed by Buddy Esquire",
+   "It is held by Cornell"
+  ],
+  "answer": 1,
+  "why": "Christie's says no contemporary examples are known to remain extant and the familiar card was an artistic recreation.",
+  "section": "hiphop"
+ },
+ {
+  "q": "How does the UK's 1994 Criminal Justice and Public Order Act define the music at a rave?",
+  "options": [
+   "Music played after midnight",
+   "Sounds wholly or predominantly characterised by a succession of repetitive beats",
+   "Any amplified electronic music",
+   "Music over 100 decibels"
+  ],
+  "answer": 1,
+  "why": "Section 63 defines the music by its repetitive beats, inside a section on police powers to remove people from a rave.",
+  "section": "rave"
+ },
+ {
+  "q": "Where did Flatstock, the gig poster convention, debut in 2002?",
+  "options": [
+   "Austin",
+   "Chicago",
+   "San Francisco",
+   "Seattle"
+  ],
+  "answer": 2,
+  "why": "It debuted in San Francisco and became part of SXSW in Austin, where it has run for more than a dozen years.",
+  "section": "gigposter"
+ }
+]

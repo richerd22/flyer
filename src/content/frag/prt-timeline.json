@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1798",
+  "label": "Lithography invented",
+  "detail": "Alois Senefelder invents lithography, letting a hand drawing print directly.",
+  "source_url": "https://www.vam.ac.uk/articles/a-short-history-of-the-poster",
+  "era": "Before 1800"
+ },
+ {
+  "date": "1866",
+  "label": "First color lithograph posters",
+  "detail": "Jules Chéret prints color lithograph posters with a three-stone process.",
+  "source_url": "https://www.vam.ac.uk/articles/a-short-history-of-the-poster",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1879",
+  "label": "Hatch Show Print opens",
+  "detail": "The Nashville shop starts printing letterpress posters from wood type.",
+  "source_url": "https://hatchshowprint.com/learn",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1922-08-18",
+  "label": "DIN 476 paper sizes",
+  "detail": "Walter Porstmann's A-series standard is published: A0 is one square meter, each size half the one before.",
+  "source_url": "https://www.din.de/en/din-and-our-partners/press/press-releases/happy-birthday-a4--880198",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1938",
+  "label": "Lovell v. City of Griffin",
+  "detail": "The US Supreme Court strikes down a permit requirement for handing out leaflets.",
+  "source_url": "https://www.law.cornell.edu/constitution-conan/amendment-1/leaflets-and-handbills",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1959",
+  "label": "Xerox 914",
+  "detail": "The first fully automatic plain-paper office copier goes into production.",
+  "source_url": "https://www.thehenryford.org/collections/explore/articles/xerox",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1961",
+  "label": "Letraset dry transfer",
+  "detail": "Letraset launches its first rub-down typefaces.",
+  "source_url": "https://eyemagazine.com/feature/article/rub-down-revolution",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1984-05-15",
+  "label": "Taxpayers for Vincent",
+  "detail": "The US Supreme Court upholds Los Angeles's ban on signs on public property, utility poles included.",
+  "source_url": "https://law.cornell.edu/supremecourt/text/466/789",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1984",
+  "label": "Risograph 007",
+  "detail": "Riso's first machine to make the master and print in one unit.",
+  "source_url": "https://www.risoprinter.de/en/company/history",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1990-02-19",
+  "label": "Photoshop 1.0",
+  "detail": "Photoshop reaches store shelves.",
+  "source_url": "https://blog.adobe.com/en/publish/2015/02/18/photoshop-turns-25-qa-with-thomas-knoll",
+  "era": "1946-1999"
+ },
+ {
+  "date": "2004-09-09",
+  "label": "Seattle pole ban reinstated",
+  "detail": "The Washington Supreme Court reverses the 2002 appeals ruling and upholds Seattle's poster ban.",
+  "source_url": "https://caselaw.findlaw.com/court/wa-supreme-court/1039924.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2005",
+  "label": "Clean Neighbourhoods and Environment Act",
+  "detail": "England and Wales tighten fly-posting law; default fixed penalty rises from £50 to £75.",
+  "source_url": "https://www.legislation.gov.uk/ukpga/2005/16/notes/division/5/1/4/data.pdf",
+  "era": "2000-now"
+ }
+]

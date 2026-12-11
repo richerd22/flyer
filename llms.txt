@@ -29,6 +29,8 @@ Independent cited field guide, 27,154 words, 307 sources, updated December 2026.
 
 ## Sister guides
 - https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
 - https://run.cold.fyi/ - The Run: how touring works
 - https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
 - https://finale.cold.fyi/ - The Finale: how fireworks work

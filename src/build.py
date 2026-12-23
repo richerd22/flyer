@@ -281,6 +281,7 @@ for s in sections:
 lede_refs = set()
 lede_md = footnotes(re.sub(r"^#\s+.*\n", "", lede_md, count=1), lede_refs)
 lede_html = modules(mdhtml(lede_md))
+home_lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
 if missing:
     msg = "unknown footnote keys: " + ", ".join(sorted(missing))
     if STRICT:
@@ -426,7 +427,7 @@ def hub():
 <p class="dek">Every show starts on a piece of paper: the letterpress poster, the Fillmore handbill, the punk photocopy, the Bronx party flyer, the rave flyer with a phone number and a map point, and the square on your feed. Who made them, how they were printed, where they got stapled and who collects them now.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start at the pole</a><a href="/designs/">Landmark designs</a><a href="/designers/">Every designer</a></div></div>
 <div class="hero-v">{hero()}</div></div></section>
-<section class="lede col">{lede_html}</section>
+<section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
 {ph}
 </main>"""

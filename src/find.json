@@ -1,0 +1,119 @@
+{
+ "name": "The Flyer",
+ "titles": {
+  "basics": "Flyers, posters, handbills and broadsides: where they began",
+  "club": "Club flyer design: Hacienda, superclubs, New York, Berlin",
+  "collecting": "Collecting gig posters and rave flyers, and who owns them",
+  "feed": "How event flyers moved to Instagram, and what size to use",
+  "street": "Flyering and fly-posting laws, and who works a street team",
+  "print": "How flyers and posters are printed: offset, riso, screenprint",
+  "punk": "Punk flyers and the photocopier",
+  "rave": "Rave flyers: the smiley, the art and the map points",
+  "psychedelic": "Psychedelic posters: the Fillmore, the Avalon, the Big Five",
+  "hiphop": "Early hip-hop party flyers from the Bronx",
+  "gigposter": "The gig poster revival: Flatstock, Mondo, screenprints"
+ },
+ "noticed": [
+  [
+   "I can't read this poster",
+   "/psychedelic/#why-are-psychedelic-posters-so-hard-to-read"
+  ],
+  [
+   "There's a smiley on it",
+   "/rave/#who-put-the-smiley-on-the-acid-house-flyer"
+  ],
+  [
+   "The colors fade into each other",
+   "/print/#what-are-split-fountain-and-rainbow-roll"
+  ],
+  [
+   "It's stapled to a phone pole",
+   "/street/#is-it-illegal-to-put-flyers-on-telephone-poles"
+  ],
+  [
+   "The orange glows",
+   "/print/#where-did-day-glo-come-from"
+  ],
+  [
+   "One name is huge, mine is tiny",
+   "/street/#who-decides-the-font-size-on-a-festival-lineup-poster"
+  ],
+  [
+   "It only says to call a number",
+   "/rave/#how-did-american-raves-use-info-lines-and-map-points"
+  ],
+  [
+   "The logo looks like a cereal box",
+   "/rave/#why-did-rave-flyers-copy-brand-logos"
+  ],
+  [
+   "It was painted on a flour sack",
+   "/world/#why-were-ghana-s-movie-posters-painted-on-flour-sacks"
+  ],
+  [
+   "It looks photocopied on purpose",
+   "/punk/#why-were-punk-flyers-photocopied"
+  ],
+  [
+   "Is this poster worth anything?",
+   "/letterpress/#what-is-the-most-expensive-concert-poster-ever-sold"
+  ],
+  [
+   "AI made the flyer",
+   "/feed/#why-are-people-angry-about-ai-made-flyers-and-posters"
+  ]
+ ],
+ "headings": {
+  "world": {
+   "where-do-us-posters-fit-in": "Where do US street posters fit in?"
+  },
+  "feed": {
+   "is-print-coming-back": "Are printed flyers coming back?"
+  },
+  "print": {
+   "what-did-templates-change": "What did design templates change about flyers?"
+  },
+  "collecting": {
+   "where-are-other-poster-archives-held": "Where are other gig poster archives held?"
+  }
+ },
+ "also": {
+  "print": {
+   "what-are-split-fountain-and-rainbow-roll": "gradient rainbow blend"
+  }
+ },
+ "nextdoor": {
+  "street": [
+   {
+    "at": "who-decides-the-font-size-on-a-festival-lineup-poster",
+    "name": "The Wristband",
+    "url": "https://wristband.cold.fyi/lineup/#why-are-some-names-bigger-on-the-poster",
+    "text": "Why are some names bigger on the poster?"
+   }
+  ],
+  "punk": [
+   {
+    "at": "why-were-punk-flyers-photocopied",
+    "name": "The Merch",
+    "url": "https://merch.cold.fyi/bootlegs/#where-did-bootleg-band-shirts-start",
+    "text": "Where did bootleg band shirts start?"
+   }
+  ],
+  "psychedelic": [
+   {
+    "at": "where-did-skeleton-and-roses-come-from",
+    "name": "The Merch",
+    "url": "https://merch.cold.fyi/icons/#where-does-the-unknown-pleasures-image-come-from",
+    "text": "Where does the Unknown Pleasures image come from?"
+   }
+  ],
+  "collecting": [
+   {
+    "at": "who-owns-the-copyright-to-a-flyer",
+    "name": "The Multiplex",
+    "url": "https://multiplex.cold.fyi/lobby/#what-are-the-numbers-in-the-corner-of-old-posters",
+    "text": "What are the numbers in the corner of old posters?"
+   }
+  ]
+ }
+}

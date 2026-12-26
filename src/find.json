@@ -114,6 +114,14 @@
     "url": "https://multiplex.cold.fyi/lobby/#what-are-the-numbers-in-the-corner-of-old-posters",
     "text": "What are the numbers in the corner of old posters?"
    }
+  ],
+  "rave": [
+   {
+    "at": "what-are-old-rave-flyers-worth",
+    "name": "The Multiplex",
+    "url": "https://multiplex.cold.fyi/buckets/#do-popcorn-buckets-hold-their-value",
+    "text": "Do popcorn buckets hold their value?"
+   }
   ]
  }
 }
